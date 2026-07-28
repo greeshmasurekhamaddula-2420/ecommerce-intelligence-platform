@@ -328,20 +328,20 @@ Outputs include:
 
 ## Dashboard
 
-![DASHBOARD](image-1.png)
+![DASHBOARD](assets/image-1.png)
 
 ---
 
 ## Analytics
 
-![ANALYTICS](image-2.png)
+![ANALYTICS](assets/image-2.png)
 
 ---
 
 ## Machine Learning Prediction
 
-![LATE PREDICTION](image-3.png)
-![alt text](image-4.png)
+![LATE PREDICTION](assets/image-3.png)
+![alt text](assets/image-4.png)
 
 ---
 
